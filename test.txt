@@ -1,0 +1,5 @@
+Artificial Intelligence (AI) is a branch of computer science that focuses on creating machines capable of thinking and learning like humans. AI systems are designed to analyze data, recognize patterns, and make decisions with minimal human intervention. Today, AI is becoming an important part of our daily lives.
+
+AI is widely used in areas such as healthcare, education, transportation, and business. For example, AI helps doctors diagnose diseases, powers voice assistants like chatbots, and improves online recommendations. In education, AI can personalize learning and help students understand difficult topics more easily.
+
+Although AI offers many benefits, it also raises concerns such as job displacement and data privacy. Therefore, it is important to use AI responsibly and ethically. When developed and used properly, Artificial Intelligence has the potential to improve human life and solve many complex problems in the future.
